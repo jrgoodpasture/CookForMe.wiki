@@ -1,1 +1,17 @@
-TODO
+# FAQ
+## What is CookForMe?
+The goal of this project was to create a hands free cooking assistant in the kitchen using Amazon’s Alexa. The features for CookForMe include the ability to find and read out recipes, modify recipes, and recommend recipes. 
+
+## How do I use it?
+Simply say “Alexa, CookForMe” to turn on the alexa skill. Say “help” to find the commands you can use or look at “What are the commands that users can use?” part in FAQ.
+
+## What are the commands that users can use?
+Find me recipe for .. “recipe”: CookForMe will search the recipe and return top 5 recipes from Spoonacular API.
+Get me instructions for… “recipe”: CookForMe will read of the instruction of the recipe step by step. It stops after each step to ask whether user wants it to proceed to next step. Say “YES” to continue, say “NO” to stop.
+Change “ingredient1” to “ingredient2”: By saying this command, the recipe’s ingredient1 will be replaced by ingredient2, and the modified recipe will be stored in the user’s database. When the user gets the instruction for the modified recipe, CookForMe will get it from the user’s database and read off the modified recipe.
+Recommend me recipe {for vegetarian}: CookForMe will recommend 5 random recipes. User can get 5 recipes for vegetarian by simply saying  “Recommend me recipe for vegetarian”.
+Continue: In a case CookForMe gets turned off because of user’s inactivity for a long time, user can return to the state the time it was turned off. It will start reading off from where it was reading previously.
+
+## Change does not work. How do I make it work?
+You need to activate “Get me instructions for.. “ first in order to use “Change”. First, you get the instruction for the recipe you want to find, and you can say “Change ingredient1 to ingredient2”. The ingredient1 must exist in the recipe you searched.
+If it does not work, check the format of the command. Say “Change ingredient1 to ingredient2.”
