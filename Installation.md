@@ -9,7 +9,7 @@ This repository must be cloned or downloaded to use the code. An example is belo
 ```
 git clone https://github.com/jrgoodpasture/CookForMe.git
 ```
-Must change the application id in the code as own application id.
+Must change the application id in the code as own application id (can be found in AWS).
 
 ## Installing Node Modules
 Inside the /src directory, there is a file called package.json. This file contains all the dependencies for this project.
