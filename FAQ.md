@@ -7,9 +7,13 @@ Simply say “Alexa, CookForMe” to turn on the alexa skill. Say “help” to 
 
 ## What are the commands that users can use?
 Find me recipe for .. “recipe”: CookForMe will search the recipe and return top 5 recipes from Spoonacular API.
+
 Get me instructions for… “recipe”: CookForMe will read of the instruction of the recipe step by step. It stops after each step to ask whether user wants it to proceed to next step. Say “YES” to continue, say “NO” to stop.
+
 Change “ingredient1” to “ingredient2”: By saying this command, the recipe’s ingredient1 will be replaced by ingredient2, and the modified recipe will be stored in the user’s database. When the user gets the instruction for the modified recipe, CookForMe will get it from the user’s database and read off the modified recipe.
+
 Recommend me recipe {for vegetarian}: CookForMe will recommend 5 random recipes. User can get 5 recipes for vegetarian by simply saying  “Recommend me recipe for vegetarian”.
+
 Continue: In a case CookForMe gets turned off because of user’s inactivity for a long time, user can return to the state the time it was turned off. It will start reading off from where it was reading previously.
 
 ## Change does not work. How do I make it work?
