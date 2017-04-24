@@ -39,3 +39,10 @@ or
 ```
 ./publish.sh
 ```
+
+## Spoonacular API
+An account must be made from [here](https://market.mashape.com/spoonacular/recipe-food-nutrition).
+Currently, a username and password is provided.
+
+## Database
+This project is using a mysql database in AWS. Creating a new database is possible but not currently required.
