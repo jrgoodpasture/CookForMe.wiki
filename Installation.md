@@ -1,13 +1,20 @@
 # Detailed Installation Guide
 
-## Node.js
+## Installing Node.js
 Node.js must be installed first for this project since we are using node modules.
 Install from [here](https://nodejs.org/en)
 
-## Github
+## Cloning Github Repository
 This repository must be cloned or downloaded to use the code. An example is below:
 ```
 git clone https://github.com/jrgoodpasture/CookForMe.git
+```
+
+## Installing Node Modules
+Inside the /src directory, there is a file called package.json. This file contains all the dependencies for this project.
+Install them using command below:
+```
+npm install
 ```
 
 ## AWS
@@ -18,4 +25,16 @@ The command line interface is required to publish using the batch or shell scrip
 Install from [here](https://aws.amazon.com/cli/)
 Detailed guide to setting up is also provided in the link.
 
-## AWS
+Set up the lambda function in AWS and connect it with the [developer portal](developer.amazon.com).
+
+Copy over the Intent Schema, INGREDIENT, and Sample Utterances from the Interactive Model directory to the developer portal.
+
+## Publishing
+Use the scripts provided to send the /src directory zipped to AWS. Example is below for Windows and Unix, respectively:
+```
+publish
+```
+or
+```
+./publish.sh
+```
