@@ -17,6 +17,7 @@ Install them using command below inside the /src directory:
 ```
 npm install
 ```
+This will create a /node_module directory inside /src for the dependencies
 
 ## AWS
 Amazon Web Services is required for this project. Create an account from [here](https://aws.amazon.com/).
