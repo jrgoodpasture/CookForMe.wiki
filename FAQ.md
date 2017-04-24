@@ -20,3 +20,8 @@ Continue: In a case CookForMe gets turned off because of user’s inactivity for
 You need to activate “Get me instructions for.. “ first in order to use “Change”. First, you get the instruction for the recipe you want to find, and you can say “Change ingredient1 to ingredient2”. The ingredient1 must exist in the recipe you searched.
 
 If it does not work, check the format of the command. Say “Change ingredient1 to ingredient2.”
+
+## Nothing else works and my code is broken, what should I do?
+Try looking at AWS CloudWatch for errors. You can see console logging and errors here. If there is a syntax error, try using a syntax checker for javascript online.
+
+If CloudWatch says there are no error, try republishing the project using either the batch file or the shell script.
