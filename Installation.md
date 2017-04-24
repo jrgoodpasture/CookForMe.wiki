@@ -13,7 +13,7 @@ Must change the application id in the code as own application id (can be found i
 
 ## Installing Node Modules
 Inside the /src directory, there is a file called package.json. This file contains all the dependencies for this project.
-Install them using command below:
+Install them using command below inside the /src directory:
 ```
 npm install
 ```
